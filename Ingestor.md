@@ -99,6 +99,8 @@ A few templates :
 
 This features allows getting stats from the ingestor as json, for use in another program. (For example, plotting on Grafana)   
 
+The data is served as raw json on the http server set above. Assuming you set 0.0.0.0:5000 and your machine's IP is 192.168.1.4, this means you could fetch them at http://192.168.1.4:5000.
+
 Example output :
 ```
 {
