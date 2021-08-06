@@ -21,7 +21,7 @@ Then, drop this lut.png in resources/goes/gvar/lut.png. Your resources directory
 
 ## How it works
 
-Generating a decent false color composites when you are only working with Visible and limited IR channels.  
+Generating a decent false color composites when you are only working with Visible and limited IR channels is not too easy.  
 This composite is generated using the following steps :  
 - Apply some curve correction on Channel 1, making things brighter and adding contrast
 - Run Channel 1 and 4 through the LUT
