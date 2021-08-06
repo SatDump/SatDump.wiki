@@ -6,7 +6,7 @@ Huge thanks to @eswnl for his LUT!
 ## Examples imagery
 
 GOES-13 (EWS-G1) Full Disk  
-[[/images/g13_fd.png|GOES-13 (EWS-G1) Full disk]]
+[[/images/g13_fulldisk.png|GOES-13 (EWS-G1) Full disk]]
 
 GOES-15 CONUS Scan  
 [[/images/g15_conus.png|GOES-15 CONUS Scan]]
