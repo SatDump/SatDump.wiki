@@ -3,7 +3,7 @@ This process uses the visible channel and IR channel 4.
 
 Huge thanks to @eswnl for his LUT!
 
-## Examples imagery
+## Example imagery
 
 GOES-13 (EWS-G1) Full Disk  
 [[/images/g13_fulldisk.png|GOES-13 (EWS-G1) Full disk]]
