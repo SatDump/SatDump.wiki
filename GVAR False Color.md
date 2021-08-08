@@ -11,15 +11,10 @@ GOES-13 (EWS-G1) Full Disk
 GOES-15 CONUS Scan  
 [[/images/g15_conus.png|GOES-15 CONUS Scan]]
 
-## Setting it up
+## Credits
 
-This process utilizes @eswnl's FengYun-2x S-VISSR LUT.  As I do not have explicit permission to include it as of now, you have to drop it into your resources folder manually.  
-
-Download the file LUT_FY-2G_20.bmp from this repository https://github.com/eswnl/FY-2x_CLUT, and convert it to a .png named lut.png.   
-
-**DO NOT just rename the file to lut.png. This will NOT work and cause SatDump to crash. Convert it to PNG with Gimp, ffmpeg, or any other software**  
-
-Then, drop this lut.png in resources/goes/gvar/lut.png. Your resources directory on Windows will be alongside .exes files, on Linux it will be under either /usr/share/satdump/ or /usr/local/share/satdump.
+This process utilizes @eswnl's FengYun-2x S-VISSR LUT. Thanks for letting me use it!
+Original repository : https://github.com/eswnl/FY-2x_CLUT
 
 ## How it works
 
