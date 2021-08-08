@@ -13,7 +13,7 @@ GOES-15 CONUS Scan
 
 ## Credits
 
-This process utilizes @eswnl's FengYun-2x S-VISSR LUT. Thanks for letting me use it!
+This process utilizes @eswnl's FengYun-2x S-VISSR LUT. Thanks for letting me use it!  
 Original repository : https://github.com/eswnl/FY-2x_CLUT
 
 ## How it works
