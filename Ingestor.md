@@ -22,6 +22,7 @@ The configuration file format used is the following :
     "samplerate": "1000000",
     "output_folder": "ingestor_output",
     "http_server": "0.0.0.0:5000",
+    "sdr_type": "airspy",
     "sdr_settings": {
         "gain": "4",
         "bias": "0"
@@ -45,9 +46,18 @@ Folder to output data do. Some pipelines (meant for 24/7 downlinks) will write a
 Address / Port in address:port format for the internal http stats server.   
 See below for more information.
 
+**sdr_type**  
+SDR Device type, to filter a specific SDR device. Options are :  
+- airspy
+- rtlsdr
+- hackrf
+- spyserver
+- rtltcp
+- airspyhf
+- etc
+
 **sdr_settings**  
 SDR Device settings, in the same format as SatDump's GUI saves in settings.json.   
-There is currently no way to select a specific device unfortunately... Will be added soon though!
 
 A few templates :
 - Airspy
